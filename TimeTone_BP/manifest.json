@@ -1,0 +1,25 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TimeTone Dynamic World Lighting",
+    "description": "Adjusts player world visibility by the in-game day and night cycle without changing living entities or mobs.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "uuid-placeholder",
+      "version": "1.0.0",
+      "entry": "scripts/time_tone.js",
+      "dependencies": [
+        {
+          "module_name": "@minecraft/server",
+          "version": "2.9.0"
+        }
+      ]
+    }
+  ]
+}
